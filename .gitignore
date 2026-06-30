@@ -1,0 +1,6 @@
+*.csv
+*.tif
+.DS_Store
+.RData
+.Rhistory
+rsconnect/
